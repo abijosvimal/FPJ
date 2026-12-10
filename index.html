@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Simulated Patient for Social Work Training — Project Proposal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="keynote-root">
+
+    <!-- Whisper-Quiet Floating Top Navigation -->
+    <header class="hud-top on-cover" id="hudTop">
+      <div class="hud-left">
+        <button class="counter-pill" id="slideCounterBtn" title="All Slides Index (G)">01 / 16</button>
+        <nav class="chapter-crumbs" aria-label="Proposal Chapters">
+          <button class="crumb-btn active" data-section-slide="0">Title</button>
+          <button class="crumb-btn" data-section-slide="2">Overview</button>
+          <button class="crumb-btn" data-section-slide="6">Modules</button>
+          <button class="crumb-btn" data-section-slide="8">Architecture</button>
+          <button class="crumb-btn" data-section-slide="9">Data &amp; Stack</button>
+          <button class="crumb-btn" data-section-slide="11">Schedule &amp; Profile</button>
+        </nav>
+      </div>
+
+      <div class="hud-right">
+        <button class="ghost-btn" id="openIndexBtn" title="Slide Index (G)">Index</button>
+        <button class="ghost-btn" id="fullscreenBtn" title="Fullscreen (F)">Fullscreen</button>
+      </div>
+    </header>
+
+    <!-- Full-Viewport Slides Container -->
+    <main class="slides-container" id="slidesContainer">
+
+      <!-- ==================================================================
+           SLIDE 1: TITLE (Full-Bleed Editorial Cover)
+           ================================================================== -->
+      <section class="slide slide-cover active" data-slide="0" data-section="0" data-title="Title">
+        <div class="cover-grid">
+          <div>
+            <div class="cover-eyebrow">Project Proposal</div>
+            <h1 class="cover-title">AI Simulated Patient for Social Work Training</h1>
+            <p class="cover-collab">
+              <span style="opacity:0.82; font-size:16px;">Madras Christian College (Autonomous), Tambaram, Chennai</span>
+            </p>
+          </div>
+
+          <div class="cover-aside">
+            <div>
+              <div class="cover-meta-label">Proposed By</div>
+              <div class="cover-meta-val">ABIJOS VIMAL PALSAM A V</div>
+            </div>
+            <div>
+              <div class="cover-meta-label">Project Scope</div>
+              <div class="cover-meta-val" style="font-size:15px; font-weight:500;">3-Month Working Prototype &bull; Fictional Training Only</div>
+            </div>
+            <button class="cover-cta" data-jump="1">Begin Proposal &rarr;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 2: CONFIRMATION / ACCEPTANCE LETTER
+           ================================================================== -->
+      <section class="slide" data-slide="1" data-section="0" data-title="Confirmation Letter">
+        <div class="slide-inner" style="gap:16px;">
+          <div class="chapter-header" style="padding-bottom:10px;">
+            <div>
+              <div class="chapter-tag">Chapter 02 &bull; Approval</div>
+              <h2 class="chapter-title">Confirmation &amp; Acceptance Letter</h2>
+            </div>
+          </div>
+
+          <div class="acceptance-letter-stage">
+            <img
+              src="confirmation-letter.jpg"
+              alt="Signed Acceptance Letter from Department of Social Work, Madras Christian College"
+              class="acceptance-letter-img"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 3: PROJECT OVERVIEW
+           ================================================================== -->
+      <section class="slide" data-slide="2" data-section="1" data-title="Project Overview">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 03 &bull; Context</div>
+              <h2 class="chapter-title">Project Overview</h2>
+              <p class="chapter-lead">Safe, repeatable psychiatric interview preparation before real clinical fieldwork.</p>
+            </div>
+            <span class="tag-inline sage">Educational Training Only</span>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger-row">
+              <div class="ledger-key clay">Problem</div>
+              <div class="ledger-val">
+                Social work students feel unprepared for their first conversations with psychiatric patients, and safe practice is limited.
+              </div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key">Solution</div>
+              <div class="ledger-val">
+                A web application where an AI plays a fictional psychiatric patient.
+              </div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key">How It Works</div>
+              <div class="ledger-val">
+                Choose a patient profile, interview the patient by text or voice, then receive scored feedback.
+              </div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key">Scope</div>
+              <div class="ledger-val">
+                Strictly a training tool only, with no real patient data and no real diagnosis.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 4: PROJECT DOMAIN
+           ================================================================== -->
+      <section class="slide" data-slide="3" data-section="1" data-title="Project Domain">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 04 &bull; Interdisciplinary Convergence</div>
+              <h2 class="chapter-title">Project Domain</h2>
+              <p class="chapter-lead">Uniting Artificial Intelligence and Data Science with Psychiatric Social Work education.</p>
+            </div>
+            <span class="tag-inline">Data Science &times; Social Work</span>
+          </div>
+
+          <div class="split-asymmetric" style="align-items:center;">
+            <div style="display:flex; flex-direction:column; align-items:center;">
+              <svg viewBox="0 0 340 265" width="100%" style="max-width:340px;" aria-label="Interdisciplinary Domain Venn Diagram">
+                <g class="venn-node active" data-domain="ai" role="button" tabindex="0" aria-label="AI and Data Science">
+                  <circle cx="120" cy="102" r="78" fill="rgba(43,69,96,0.08)" stroke="#2b4560" stroke-width="1.6" />
+                  <text x="90" y="82" text-anchor="middle" fill="#2b4560" font-size="11.5" font-weight="700">AI &amp; Data</text>
+                  <text x="90" y="96" text-anchor="middle" fill="#2b4560" font-size="11.5" font-weight="700">Science</text>
+                </g>
+                <g class="venn-node" data-domain="sw" role="button" tabindex="0" aria-label="Psychiatric Social Work">
+                  <circle cx="220" cy="102" r="78" fill="rgba(166,82,58,0.08)" stroke="#a6523a" stroke-width="1.6" />
+                  <text x="250" y="82" text-anchor="middle" fill="#a6523a" font-size="11.5" font-weight="700">Psychiatric</text>
+                  <text x="250" y="96" text-anchor="middle" fill="#a6523a" font-size="11.5" font-weight="700">Social Work</text>
+                </g>
+                <g class="venn-node" data-domain="ed" role="button" tabindex="0" aria-label="Healthcare Education">
+                  <circle cx="170" cy="176" r="76" fill="rgba(29,77,69,0.09)" stroke="#1d4d45" stroke-width="1.6" />
+                  <text x="170" y="218" text-anchor="middle" fill="#1d4d45" font-size="11.5" font-weight="700">Healthcare Education</text>
+                </g>
+                <g class="venn-node" data-domain="center" role="button" tabindex="0" aria-label="Simulated Patient">
+                  <circle cx="170" cy="129" r="32" fill="#faf7f2" stroke="#1c1917" stroke-width="1.4" />
+                  <text x="170" y="126" text-anchor="middle" fill="#1c1917" font-size="10" font-weight="700">Simulated</text>
+                  <text x="170" y="139" text-anchor="middle" fill="#1d4d45" font-size="10" font-weight="700">Patient</text>
+                </g>
+              </svg>
+              <span style="font-size:12px; color:var(--ink-muted);">Click a circle to inspect domain contribution</span>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:20px;">
+              <div class="tint-panel" style="border-left: 3px solid var(--sage);">
+                <div style="font-size:12px; font-weight:700; color:var(--sage); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:4px;" id="domainHeading">Core Domain</div>
+                <div style="font-size:15px; line-height:1.55; color:var(--ink-secondary);" id="domainDetailText">
+                  Artificial Intelligence and Data Science in healthcare education, uniting technical simulation with social work practice.
+                </div>
+              </div>
+
+              <div class="split-2">
+                <div>
+                  <div style="font-size:13px; font-weight:700; margin-bottom:8px;">Technologies</div>
+                  <ul class="clean-bullets">
+                    <li>Large language models</li>
+                    <li>Natural language processing</li>
+                    <li>Speech recognition &amp; synthesis</li>
+                    <li>Conversational AI</li>
+                  </ul>
+                </div>
+                <div class="split-divider">
+                  <div style="font-size:13px; font-weight:700; margin-bottom:8px;">Application Area</div>
+                  <ul class="clean-bullets clay">
+                    <li>Psychiatric social work</li>
+                    <li>Healthcare internships</li>
+                    <li>Mental health training</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 5: NATURE OF THE PROJECT
+           ================================================================== -->
+      <section class="slide" data-slide="4" data-section="1" data-title="Nature of the Project">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 05 &bull; Methodology</div>
+              <h2 class="chapter-title">Nature of the Project</h2>
+              <p class="chapter-lead">An applied software project paired with a comparative fine-tuning research component.</p>
+            </div>
+            <span class="tag-inline sage">Applied + Research</span>
+          </div>
+
+          <div class="split-2" style="padding: 8px 0;">
+            <div class="tint-panel accent-sage">
+              <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--sage); font-weight:700; margin-bottom:8px;">TRACK 01 &bull; MAIN SYSTEM</div>
+              <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:23px;">Prompt-Engineered AI Simulation</h3>
+              <p style="margin:0; font-size:15.5px; line-height:1.6; color:var(--ink-secondary);">
+                Uses prompt engineering and structured patient profiles on a hosted foundation LLM to deliver reliable, role-consistent student practice.
+              </p>
+            </div>
+
+            <div class="tint-panel accent-clay">
+              <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--clay); font-weight:700; margin-bottom:8px;">TRACK 02 &bull; RESEARCH EXPERIMENT</div>
+              <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:23px;">Fine-Tuned Small Model Comparison</h3>
+              <p style="margin:0; font-size:15.5px; line-height:1.6; color:var(--ink-secondary);">
+                A small open-source model is fine-tuned with LoRA on reviewed dialogues and benchmarked directly against the main system.
+              </p>
+            </div>
+          </div>
+
+          <div class="ledger" style="border-top:1px solid var(--rule);">
+            <div class="ledger-row">
+              <div class="ledger-key" style="font-size:17px;">Users</div>
+              <div class="ledger-val">Students, teachers, and faculty.</div>
+            </div>
+            <div class="ledger-row">
+              <div class="ledger-key clay" style="font-size:17px;">Limits</div>
+              <div class="ledger-val">Training only, fictional cases, and no clinical advice.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 6: OBJECTIVES
+           ================================================================== -->
+      <section class="slide" data-slide="5" data-section="1" data-title="Objectives">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 06 &bull; Project Goals</div>
+              <h2 class="chapter-title">Objectives</h2>
+              <p class="chapter-lead">Seven clear milestones guiding implementation, pedagogy, and evaluation.</p>
+            </div>
+            <div class="tab-strip" id="objFilterTabs">
+              <button class="tab-btn active" data-obj-filter="all">All (7)</button>
+              <button class="tab-btn" data-obj-filter="practice">Student Practice</button>
+              <button class="tab-btn" data-obj-filter="tech">Multimodal &amp; Research</button>
+            </div>
+          </div>
+
+          <div class="obj-grid" id="objectivesGrid">
+            <div class="obj-row" data-cat="practice">
+              <span class="obj-num">01</span>
+              <span style="font-size:15.5px; line-height:1.5; color:var(--ink-secondary);">Give students a safe place to practice patient interviews</span>
+            </div>
+            <div class="obj-row" data-cat="practice">
+              <span class="obj-num">02</span>
+              <span style="font-size:15.5px; line-height:1.5; color:var(--ink-secondary);">Simulate many patient profiles on demand</span>
+            </div>
+            <div class="obj-row" data-cat="practice">
+              <span class="obj-num">03</span>
+              <span style="font-size:15.5px; line-height:1.5; color:var(--ink-secondary);">Make practice engaging with a rapport meter, points, and levels</span>
+            </div>
+            <div class="obj-row" data-cat="practice">
+              <span class="obj-num">04</span>
+              <span style="font-size:15.5px; line-height:1.5; color:var(--ink-secondary);">Evaluate each interview and give specific feedback</span>
+            </div>
+            <div class="obj-row" data-cat="tech">
+              <span class="obj-num">05</span>
+              <span style="font-size:15.5px; line-height:1.5; color:var(--ink-secondary);">Support text and voice, with an animated avatar</span>
+            </div>
+            <div class="obj-row" data-cat="tech">
+              <span class="obj-num">06</span>
+              <span style="font-size:15.5px; line-height:1.5; color:var(--ink-secondary);">Test whether a fine-tuned small model can match the main model</span>
+            </div>
+            <div class="obj-row" data-cat="tech" style="grid-column: 1 / -1;">
+              <span class="obj-num" style="color:var(--clay);">07</span>
+              <span style="font-size:15.5px; line-height:1.5; color:var(--ink); font-weight:600;">Deliver a working prototype in three months</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 7: MODULES (1 TO 5)
+           ================================================================== -->
+      <section class="slide" data-slide="6" data-section="2" data-title="Modules (1 to 5)">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 07 &bull; Core Simulation</div>
+              <h2 class="chapter-title">Modules (1 to 5)</h2>
+              <p class="chapter-lead">Access roles, case creation, patient persona engine, voice interaction, and 2D avatar.</p>
+            </div>
+            <span class="tag-inline">Select a module to inspect</span>
+          </div>
+
+          <div class="rail-layout">
+            <div class="rail-list" id="mod15List">
+              <button class="rail-item active" data-mod="1">
+                <span class="rail-num">01</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">User and access management</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">Student and teacher roles, with separate views</div>
+                </div>
+              </button>
+              <button class="rail-item" data-mod="2">
+                <span class="rail-num">02</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">Case builder</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">Diagnosis, age, gender, backstory, MSE findings, random/blind &amp; sharing</div>
+                </div>
+              </button>
+              <button class="rail-item" data-mod="3">
+                <span class="rail-num">03</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">Patient simulation engine</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">Turns the profile into an in-character AI patient that opens up gradually</div>
+                </div>
+              </button>
+              <button class="rail-item" data-mod="4">
+                <span class="rail-num">04</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">Voice interaction</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">Speech-to-text and text-to-speech, matched to the patient</div>
+                </div>
+              </button>
+              <button class="rail-item" data-mod="5">
+                <span class="rail-num">05</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">Avatar</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">2D animated patient with emotion states and lip movement</div>
+                </div>
+              </button>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:20px;">
+              <div>
+                <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--sage); font-weight:700; margin-bottom:6px;" id="mod15Tag">MODULE 01 &bull; ACCESS</div>
+                <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:24px;" id="mod15Title">User and access management</h3>
+                <p style="margin:0; font-size:15px; line-height:1.6; color:var(--ink-secondary);" id="mod15Desc">
+                  Separates student and teacher experiences. Students access active cases, practice sessions, and personal debrief history; teachers configure cases, share blind assignments, and monitor cohort readiness.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 8: MODULES (6 TO 10)
+           ================================================================== -->
+      <section class="slide" data-slide="7" data-section="2" data-title="Modules (6 to 10)">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 08 &bull; Feedback, Governance &amp; Research</div>
+              <h2 class="chapter-title">Modules (6 to 10)</h2>
+              <p class="chapter-lead">Engagement, structured debriefing, progress tracking, safety guardrails, and LoRA adaptation.</p>
+            </div>
+            <span class="tag-inline clay">Safety-First Design</span>
+          </div>
+
+          <div class="rail-layout">
+            <div class="rail-list" id="mod610List">
+              <button class="rail-item active" data-mod="6">
+                <span class="rail-num">06</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">Gamification</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">Rapport meter, points, and levels</div>
+                </div>
+              </button>
+              <button class="rail-item" data-mod="7">
+                <span class="rail-num">07</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">Evaluation and debrief</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">Rubric scores, strengths, missed findings, and a case reveal</div>
+                </div>
+              </button>
+              <button class="rail-item" data-mod="8">
+                <span class="rail-num">08</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">Session history and teacher dashboard</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">Saved transcripts, scores, and class progress</div>
+                </div>
+              </button>
+              <button class="rail-item" data-mod="9">
+                <span class="rail-num">09</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">Safety and moderation</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">No self-harm methods, no diagnosis/advice, break-character rule, faculty-approved cases</div>
+                </div>
+              </button>
+              <button class="rail-item" data-mod="10">
+                <span class="rail-num">10</span>
+                <div>
+                  <div style="font-size:14px; font-weight:600;">Model adaptation experiment</div>
+                  <div style="font-size:12.5px; color:var(--ink-muted);">Fine-tune a small open-source model with LoRA and compare with the main model</div>
+                </div>
+              </button>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:20px;">
+              <div>
+                <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--sage); font-weight:700; margin-bottom:6px;" id="mod610Tag">MODULE 06 &bull; ENGAGEMENT</div>
+                <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:24px;" id="mod610Title">Gamification</h3>
+                <p style="margin:0; font-size:15px; line-height:1.6; color:var(--ink-secondary);" id="mod610Desc">
+                  A live rapport meter tracks empathetic communication, awarding points and progression levels as students navigate increasingly nuanced patient interviews.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 9: SYSTEM WORKFLOW & ARCHITECTURE MODEL (EMBEDDED MODEL)
+           ================================================================== -->
+      <section class="slide" data-slide="8" data-section="3" data-title="System Architecture & Workflow">
+        <div class="slide-inner" style="gap:18px;">
+          <div class="chapter-header" style="padding-bottom:12px;">
+            <div>
+              <div class="chapter-tag">Chapter 09 &bull; Proposed System Model</div>
+              <h2 class="chapter-title">System Workflow &amp; Architecture Model</h2>
+              <p class="chapter-lead">End-to-end 7-step operational flow mapped directly onto the modular system architecture.</p>
+            </div>
+            <div class="tab-strip" id="slide9ViewTabs">
+              <button class="tab-btn active" data-s9-view="workflow">7-Step Workflow</button>
+              <button class="tab-btn" data-s9-view="architecture">Architecture Model</button>
+            </div>
+          </div>
+
+          <!-- VIEW A: 7-STEP WORKFLOW -->
+          <div id="s9WorkflowPanel" style="display:flex; flex-direction:column; gap:18px;">
+            <div class="wf-strip" id="workflowTrack">
+              <button class="wf-node active" data-wf="1"><span class="wf-step-idx">01</span><span class="wf-node-title">Login (Student / Teacher)</span></button>
+              <button class="wf-node" data-wf="2"><span class="wf-step-idx">02</span><span class="wf-node-title">Build, Random or Shared Case</span></button>
+              <button class="wf-node" data-wf="3"><span class="wf-step-idx">03</span><span class="wf-node-title">Create Record &amp; AI Prompt</span></button>
+              <button class="wf-node" data-wf="4"><span class="wf-step-idx">04</span><span class="wf-node-title">Interview via Text or Voice</span></button>
+              <button class="wf-node" data-wf="5"><span class="wf-step-idx">05</span><span class="wf-node-title">End &amp; Add Impression</span></button>
+              <button class="wf-node" data-wf="6"><span class="wf-step-idx">06</span><span class="wf-node-title">Debrief &amp; Case Reveal</span></button>
+              <button class="wf-node" data-wf="7"><span class="wf-step-idx">07</span><span class="wf-node-title">Save to History</span></button>
+            </div>
+
+            <div class="split-asymmetric tint-panel" style="align-items:center;">
+              <div>
+                <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--clay); font-weight:700; margin-bottom:4px;" id="wfStepBadge">STEP 1 OF 7 &bull; ACTOR: STUDENT OR TEACHER</div>
+                <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:22px;" id="wfStepTitle">User logs in as a student or teacher</h3>
+                <p style="margin:0; font-size:14.5px; line-height:1.55; color:var(--ink-secondary);" id="wfStepDesc">
+                  Role-based login directs students to active practice cases and teachers to case authoring, blind assignments, and cohort tracking.
+                </p>
+              </div>
+
+              <div class="split-divider" style="display:flex; flex-direction:column; gap:10px;">
+                <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--ink-muted);" id="wfModuleLink">Linked Modules: Module 1 (User &amp; Access Management)</div>
+                <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                  <button class="link-btn" id="wfPrevBtn">&larr; Previous</button>
+                  <button class="link-btn" id="wfNextBtn">Next Step &rarr;</button>
+                  <button class="ghost-btn" id="wfPlayBtn">Auto-Step</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIEW B: SYSTEM ARCHITECTURE DIAGRAM (SVG MODEL) -->
+          <div id="s9ArchPanel" style="display:none; flex-direction:column; gap:14px;">
+            <svg viewBox="0 0 1000 156" width="100%" class="arch-diagram-svg" aria-label="System Architecture Block Diagram">
+              <defs>
+                <marker id="arrowHead" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+                  <polygon points="0 0, 8 3, 0 6" fill="#78716c" />
+                </marker>
+              </defs>
+
+              <!-- Connectors -->
+              <line x1="210" y1="78" x2="258" y2="78" stroke="#78716c" stroke-width="1.5" marker-end="url(#arrowHead)" />
+              <line x1="470" y1="78" x2="518" y2="78" stroke="#78716c" stroke-width="1.5" marker-end="url(#arrowHead)" />
+              <line x1="730" y1="78" x2="778" y2="78" stroke="#78716c" stroke-width="1.5" marker-end="url(#arrowHead)" />
+
+              <!-- Layer 1: Knowledge & Cases -->
+              <g class="arch-block active" data-arch="kb">
+                <rect x="10" y="18" width="200" height="120" rx="8" fill="#e2f0ea" stroke="#1d4d45" stroke-width="1.6" />
+                <text x="26" y="42" fill="#a6523a" font-size="10.5" font-family="monospace" font-weight="700">01 KNOWLEDGE &amp; CASES</text>
+                <text x="26" y="66" fill="#1c1917" font-size="14" font-weight="700">ICD-10/11 + Case Builder</text>
+                <text x="26" y="88" fill="#44403c" font-size="11.5">• 8–15 Fictional Cases</text>
+                <text x="26" y="106" fill="#44403c" font-size="11.5">• Random / Blind / Shared</text>
+                <text x="26" y="124" fill="#1d4d45" font-size="11.5" font-weight="600">• Faculty Sign-Off Gate</text>
+              </g>
+
+              <!-- Layer 2: Simulation & LoRA Core -->
+              <g class="arch-block" data-arch="engine">
+                <rect x="265" y="18" width="205" height="120" rx="8" fill="#e1eef4" stroke="#2b4560" stroke-width="1.6" />
+                <text x="281" y="42" fill="#2b4560" font-size="10.5" font-family="monospace" font-weight="700">02 DUAL AI ENGINE</text>
+                <text x="281" y="66" fill="#1c1917" font-size="14" font-weight="700">Patient Simulation</text>
+                <text x="281" y="88" fill="#44403c" font-size="11.5">• Main Hosted Foundation LLM</text>
+                <text x="281" y="106" fill="#44403c" font-size="11.5">• LoRA Fine-Tuned Small Model</text>
+                <text x="281" y="124" fill="#44403c" font-size="11.5">• Gradual Opening &amp; Cues</text>
+              </g>
+
+              <!-- Layer 3: Multimodal & Voice -->
+              <g class="arch-block" data-arch="voice">
+                <rect x="525" y="18" width="205" height="120" rx="8" fill="#e6f3ef" stroke="#1d4d45" stroke-width="1.6" />
+                <text x="541" y="42" fill="#1d4d45" font-size="10.5" font-family="monospace" font-weight="700">03 INTERFACE &amp; VOICE</text>
+                <text x="541" y="66" fill="#1c1917" font-size="14" font-weight="700">Text, Voice &amp; 2D Avatar</text>
+                <text x="541" y="88" fill="#44403c" font-size="11.5">• Whisper STT + Matched TTS</text>
+                <text x="541" y="106" fill="#44403c" font-size="11.5">• Emotion States &amp; Lip Sync</text>
+                <text x="541" y="124" fill="#44403c" font-size="11.5">• Rapport Meter, Pts, Levels</text>
+              </g>
+
+              <!-- Layer 4: Evaluation & Persistence -->
+              <g class="arch-block" data-arch="eval">
+                <rect x="785" y="18" width="205" height="120" rx="8" fill="#f7ebe3" stroke="#a6523a" stroke-width="1.6" />
+                <text x="801" y="42" fill="#a6523a" font-size="10.5" font-family="monospace" font-weight="700">04 DEBRIEF &amp; DATA</text>
+                <text x="801" y="66" fill="#1c1917" font-size="14" font-weight="700">Evaluator &amp; Dashboard</text>
+                <text x="801" y="88" fill="#44403c" font-size="11.5">• Rubric Scores &amp; Strengths</text>
+                <text x="801" y="106" fill="#44403c" font-size="11.5">• Missed Findings &amp; Reveal</text>
+                <text x="801" y="124" fill="#44403c" font-size="11.5">• PostgreSQL History &amp; Logs</text>
+              </g>
+            </svg>
+
+            <div class="tint-panel" id="archDetailStrip" style="padding:14px 18px; border-left:3px solid var(--sage);">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 10: DATA COLLECTION: KNOWLEDGE BASE AND CASES
+           ================================================================== -->
+      <section class="slide" data-slide="9" data-section="4" data-title="Knowledge Base & Cases">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 10 &bull; Knowledge Base</div>
+              <h2 class="chapter-title">Data Collection: Knowledge Base &amp; Cases</h2>
+              <p class="chapter-lead">Grounded in ICD-10-CM and WHO ICD-11, with faculty validation on every record.</p>
+            </div>
+            <span class="tag-inline sage">8–15 Conditions &bull; 8–15 Fictional Cases</span>
+          </div>
+
+          <div class="split-asymmetric">
+            <div style="display:flex; flex-direction:column; gap:18px;">
+              <div>
+                <div style="font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--sage); margin-bottom:8px;">Sources &amp; Governance</div>
+                <ul class="clean-bullets">
+                  <li><strong>Sources:</strong> ICD-10-CM code lists and WHO ICD API (ICD-11)</li>
+                  <li><strong>Volume:</strong> 8 to 15 conditions and 8 to 15 fictional cases</li>
+                  <li><strong>Validation:</strong> Faculty sign off on every record</li>
+                </ul>
+              </div>
+            </div>
+
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-wrap:wrap; gap:8px;">
+                <span style="font-size:13px; font-weight:700;">Illustrative Condition Schema Preview</span>
+                <div class="tab-strip" id="kbSampleTabs">
+                  <button class="tab-btn active" data-kb="dep">Sample A</button>
+                  <button class="tab-btn" data-kb="anx">Sample B</button>
+                  <button class="tab-btn" data-kb="adj">Sample C</button>
+                </div>
+              </div>
+              <table class="schema-table" id="kbRecordTable">
+                <!-- Populated by JS -->
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 11: PROJECT DEVELOPMENT ENVIRONMENT
+           ================================================================== -->
+      <section class="slide" data-slide="10" data-section="4" data-title="Development Environment">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 11 &bull; Stack &amp; Infrastructure</div>
+              <h2 class="chapter-title">Project Development Environment</h2>
+            </div>
+            <div class="tab-strip" id="stackPhaseTabs">
+              <button class="tab-btn active" data-stack="target">Target Web App</button>
+              <button class="tab-btn" data-stack="proto">Prototype Phase</button>
+            </div>
+          </div>
+
+          <div class="split-2">
+            <table class="schema-table">
+              <tbody>
+                <tr>
+                  <th>Languages</th>
+                  <td>Python, JavaScript</td>
+                </tr>
+                <tr>
+                  <th>Backend &amp; Frontend</th>
+                  <td id="stackAppCell">FastAPI, React</td>
+                </tr>
+                <tr>
+                  <th>Database</th>
+                  <td id="stackDbCell">PostgreSQL</td>
+                </tr>
+                <tr>
+                  <th>AI &amp; Voice</th>
+                  <td>Hosted foundation LLM, Whisper, text-to-speech service</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <table class="schema-table">
+              <tbody>
+                <tr>
+                  <th>Model Training</th>
+                  <td>Hugging Face Transformers and PEFT (LoRA) on a Colab or university GPU</td>
+                </tr>
+                <tr>
+                  <th>Tools</th>
+                  <td>VS Code, Git and GitHub, Postman</td>
+                </tr>
+                <tr>
+                  <th>Deployment</th>
+                  <td>Vercel and Render</td>
+                </tr>
+                <tr>
+                  <th>Hardware</th>
+                  <td>Laptop with 8 GB RAM or more, microphone, internet</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="tint-panel" id="stackNoteStrip" style="font-size:14px; color:var(--ink-secondary);">
+            <strong>Target Environment:</strong> React frontend deployed on Vercel communicates with the FastAPI backend on Render, persisted in PostgreSQL.
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 12: PROJECT SCHEDULE (3 MONTHS)
+           ================================================================== -->
+      <section class="slide" data-slide="11" data-section="5" data-title="Project Schedule (3 Months)">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 12 &bull; Timeline</div>
+              <h2 class="chapter-title">Project Schedule (3 Months)</h2>
+              <p class="chapter-lead">Twelve-week delivery plan from requirements and safety setup through pilot and deployment.</p>
+            </div>
+            <span class="tag-inline sage">12-Week Plan</span>
+          </div>
+
+          <table class="schema-table schedule-table">
+            <thead>
+              <tr>
+                <th>Timeline</th>
+                <th>Phase</th>
+                <th>Key Deliverables</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span class="phase-pill m1">Month 1 &bull; W1–2</span></th>
+                <td><strong>Requirements &amp; Safety</strong></td>
+                <td>Clinical interview rubric, safety guardrails with faculty, initial fictional cases, and backend initialization.</td>
+              </tr>
+              <tr>
+                <th><span class="phase-pill m1">Month 1 &bull; W3–4</span></th>
+                <td><strong>Text Prototype</strong></td>
+                <td>Rapid text prototype in Streamlit, in-character patient testing, and start collecting reviewed dialogues.</td>
+              </tr>
+              <tr>
+                <th><span class="phase-pill m2">Month 2 &bull; W5–6</span></th>
+                <td><strong>Auth &amp; Case Builder</strong></td>
+                <td>Student/teacher login, Case Builder workflows, random &amp; blind cases, and persistent session storage.</td>
+              </tr>
+              <tr>
+                <th><span class="phase-pill m2">Month 2 &bull; W7–8</span></th>
+                <td><strong>Voice &amp; LoRA</strong></td>
+                <td>Whisper STT + matched TTS voice pipeline, gamification (rapport meter, points, levels), and LoRA fine-tuning.</td>
+              </tr>
+              <tr>
+                <th><span class="phase-pill m3">Month 3 &bull; W9–10</span></th>
+                <td><strong>Avatar &amp; Evaluation</strong></td>
+                <td>2D avatar emotions &amp; lip sync, rubric evaluation &amp; debrief, teacher dashboard, and model comparison.</td>
+              </tr>
+              <tr>
+                <th><span class="phase-pill m3">Month 3 &bull; W11</span></th>
+                <td><strong>Student Pilot</strong></td>
+                <td>Supervised pilot with 5 to 10 consenting social work students to gather transcripts and feedback.</td>
+              </tr>
+              <tr>
+                <th><span class="phase-pill m3">Month 3 &bull; W12</span></th>
+                <td><strong>Fixes &amp; Deployment</strong></td>
+                <td>Pilot fixes, safety edge-case testing, final documentation, and web deployment via Vercel and Render.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 13: REPORTING OR CONTACT PERSON
+           ================================================================== -->
+      <section class="slide" data-slide="12" data-section="5" data-title="Reporting & Contact Person">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 13 &bull; Mentorship</div>
+              <h2 class="chapter-title">Reporting &amp; Contact Persons</h2>
+              <p class="chapter-lead">Interdisciplinary supervision across Social Work and Data Science at Madras Christian College.</p>
+            </div>
+            <span class="tag-inline">Academic Guidance</span>
+          </div>
+
+          <div class="split-2" style="padding: 8px 0;">
+            <div class="tint-panel accent-clay">
+              <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--clay); font-weight:700; margin-bottom:8px;">REPORTING PERSON</div>
+              <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:28px;">Prof. Johannes Samuel J</h3>
+              <p style="margin:0 0 18px; font-size:15.5px; line-height:1.6; color:var(--ink-secondary);">
+                Assistant Professor<br />
+                Department of Social Work (Aided)<br />
+                Madras Christian College
+              </p>
+              <div style="font-family:var(--font-mono); font-size:16px; font-weight:700; color:var(--clay);">9600082599</div>
+            </div>
+
+            <div class="tint-panel accent-sage">
+              <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--sage); font-weight:700; margin-bottom:8px;">PROJECT GUIDE</div>
+              <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:28px;">Prof. Dr. L Selvam</h3>
+              <p style="margin:0 0 18px; font-size:15.5px; line-height:1.6; color:var(--ink-secondary);">
+                Assistant Professor<br />
+                Department of Data Science (SFS)<br />
+                Madras Christian College
+              </p>
+              <div style="font-family:var(--font-mono); font-size:16px; font-weight:700; color:var(--sage);">9944963143</div>
+            </div>
+          </div>
+
+          <div style="border-top:1px solid var(--rule); padding-top:14px; display:flex; justify-content:space-between; align-items:center; font-size:13.5px; color:var(--ink-muted);">
+            <span>Proposer: <strong style="color:var(--ink);">ABIJOS VIMAL PALSAM A V</strong></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 14: ORGANIZATIONAL PROFILE
+           ================================================================== -->
+      <section class="slide" data-slide="13" data-section="5" data-title="Organizational Profile">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 14 &bull; Institution</div>
+              <h2 class="chapter-title">Organizational Profile</h2>
+            </div>
+            <span class="tag-inline sage">Madras Christian College</span>
+          </div>
+
+          <div class="dept-highlight-panel">
+            <div class="dept-highlight-eyebrow">
+              Host Partner Department
+            </div>
+            <h3 class="dept-highlight-title">
+              Department of Social Work
+            </h3>
+            <p class="dept-highlight-sub">
+              Madras Christian College (Autonomous), Tambaram, Chennai 600 059 &bull; College Est. 1837
+            </p>
+          </div>
+
+          <div class="split-2">
+            <div class="tint-panel accent-clay">
+              <div style="font-family:var(--font-mono); font-size:11.5px; font-weight:700; color:var(--clay); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:8px;">
+                Department Mission
+              </div>
+              <p style="margin:0; font-size:16px; line-height:1.6; color:var(--ink);">
+                Human rights and value-based professional social work education that empowers people to build a just society.
+              </p>
+            </div>
+
+            <div class="tint-panel accent-slate">
+              <div style="font-family:var(--font-mono); font-size:11.5px; font-weight:700; color:var(--slate); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:8px;">
+                MSW Programme &amp; Field Training
+              </div>
+              <ul class="clean-bullets" style="gap:8px;">
+                <li><strong>2-Year MSW:</strong> Community Development or Medical &amp; Psychiatric Social Work</li>
+                <li><strong>Fieldwork:</strong> Concurrent fieldwork, rural camp, study tour &amp; 240-hour block internship</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 15: EXPECTED OUTCOMES
+           ================================================================== -->
+      <section class="slide" data-slide="14" data-section="5" data-title="Expected Outcomes">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 15 &bull; Deliverables</div>
+              <h2 class="chapter-title">Expected Outcomes</h2>
+              <p class="chapter-lead">Five core software, educational, and empirical outputs delivered at project completion.</p>
+            </div>
+            <span class="tag-inline sage">5 Key Deliverables</span>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger-row" style="grid-template-columns: 44px 1fr; padding:12px 0;">
+              <span class="obj-num" style="font-size:20px;">01</span>
+              <span class="ledger-val">A working web app for practicing with AI patients</span>
+            </div>
+            <div class="ledger-row" style="grid-template-columns: 44px 1fr; padding:12px 0;">
+              <span class="obj-num" style="font-size:20px;">02</span>
+              <span class="ledger-val">A gamified dashboard with progress tracking</span>
+            </div>
+            <div class="ledger-row" style="grid-template-columns: 44px 1fr; padding:12px 0;">
+              <span class="obj-num" style="font-size:20px;">03</span>
+              <span class="ledger-val">A rubric-based evaluation module</span>
+            </div>
+            <div class="ledger-row" style="grid-template-columns: 44px 1fr; padding:12px 0;">
+              <span class="obj-num" style="font-size:20px;">04</span>
+              <span class="ledger-val">A faculty-reviewed case library</span>
+            </div>
+            <div class="ledger-row" style="grid-template-columns: 44px 1fr; padding:12px 0;">
+              <span class="obj-num" style="font-size:20px;">05</span>
+              <span class="ledger-val">A model comparison report and a pilot feedback report</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 16: LIMITATIONS AND FUTURE SCOPE
+           ================================================================== -->
+      <section class="slide" data-slide="15" data-section="5" data-title="Limitations & Future Scope">
+        <div class="slide-inner">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-tag">Chapter 16 &bull; Reflection &amp; Horizon</div>
+              <h2 class="chapter-title">Limitations &amp; Future Scope</h2>
+              <p class="chapter-lead">Transparent acknowledgement of current constraints paired with clear next-phase directions.</p>
+            </div>
+            <span class="tag-inline">Thank You</span>
+          </div>
+
+          <div class="split-2" style="padding: 8px 0;">
+            <div class="tint-panel accent-clay">
+              <h3 style="margin:0 0 14px; font-family:var(--font-display); font-size:22px; color:var(--clay);">Current Limitations</h3>
+              <ul class="clean-bullets clay">
+                <li>The AI cannot fully match a real patient, so it supplements supervised practice</li>
+                <li>Voice delay and quality depend on the services used</li>
+                <li>The fine-tuned model uses a small dataset, and its results are reported honestly</li>
+              </ul>
+            </div>
+
+            <div class="tint-panel accent-sage">
+              <h3 style="margin:0 0 14px; font-family:var(--font-display); font-size:22px; color:var(--sage);">Future Scope</h3>
+              <ul class="clean-bullets">
+                <li><strong>More languages:</strong> expand regional accessibility for local fieldwork contexts</li>
+                <li><strong>3D avatars:</strong> richer non-verbal expression and posture cues</li>
+                <li><strong>Group simulations:</strong> multi-person family or team counseling scenarios</li>
+                <li><strong>Mobile apps:</strong> flexible practice across smartphones and tablets</li>
+              </ul>
+            </div>
+          </div>
+
+          <div style="border-top:1px solid var(--rule); padding-top:16px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+            <span style="font-size:14px; color:var(--ink-secondary);">
+              <strong>ABIJOS VIMAL PALSAM A V</strong> &bull; Department of Data Science &amp; Department of Social Work, Madras Christian College
+            </span>
+            <div style="display:flex; gap:10px;">
+              <button class="link-btn" data-jump="8">Review System Model</button>
+              <button class="link-btn" data-jump="0">Return to Title</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Progress Line & Minimal Floating Controls -->
+    <div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+    <div class="theme-dock on-cover-nav" id="themeDock" role="group" aria-label="Slide Color Themes">
+      <span class="theme-dock-label" id="themeLabel">Forest Mosaic</span>
+      <button class="theme-swatch active" data-theme="mosaic" title="Forest Mosaic Theme (Slide 1 Palette)" aria-label="Forest Mosaic Theme"></button>
+      <button class="theme-swatch" data-theme="emerald" title="Botanical Emerald &amp; Mint Theme" aria-label="Botanical Emerald Theme"></button>
+      <button class="theme-swatch" data-theme="teal-gold" title="Coastal Teal &amp; Warm Gold Theme" aria-label="Coastal Teal and Gold Theme"></button>
+      <button class="theme-swatch" data-theme="terracotta" title="Forest Sage &amp; Terracotta Theme" aria-label="Forest Sage and Terracotta Theme"></button>
+    </div>
+
+    <div class="hud-bottom-nav on-cover-nav" id="hudBottomNav">
+      <button class="arrow-btn" id="prevSlideBtn" aria-label="Previous slide">&larr;</button>
+      <button class="arrow-btn" id="nextSlideBtn" aria-label="Next slide">&rarr;</button>
+    </div>
+  </div>
+
+  <!-- Minimal Full-Screen Slide Index Overlay -->
+  <div class="index-overlay" id="overviewModal" role="dialog" aria-modal="true" aria-label="Presentation Index">
+    <div style="max-width:1180px; width:100%; margin:0 auto;">
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:14px; border-bottom:1px solid var(--rule);">
+        <div>
+          <div style="font-family:var(--font-mono); font-size:11px; color:var(--clay); text-transform:uppercase; letter-spacing:0.1em;">Navigation</div>
+          <h2 style="margin:4px 0 0; font-family:var(--font-display); font-size:28px;">Proposal Chapter Index (16 Slides)</h2>
+        </div>
+        <button class="link-btn" id="closeOverviewBtn">Close (Esc)</button>
+      </div>
+      <div class="index-grid" id="overviewGrid"></div>
+    </div>
+  </div>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
